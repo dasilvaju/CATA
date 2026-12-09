@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O CATA compara as competências do seu perfil com vagas de tecnologia, mostra sua compatibilidade e sugere habilidades para estudar.">
+    <meta name="theme-color" content="#16697A">
+    <title>CATA | Encontre oportunidades compatíveis com seu perfil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles/style.css">
+</head>
+<body>
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho" id="inicio">
+        <div class="container-header">
+            <a class="marca" href="#inicio" aria-label="CATA — página inicial">
+                <img src="assets/img/logo.svg" alt="Símbolo do CATA: pontos conectados" width="48" height="48">
+                <span class="marca-texto">
+                    <span class="marca-nome">CATA</span>
+                    <span class="slogan">Conectando talentos às melhores oportunidades.</span>
+                </span>
+            </a>
+
+            <nav class="navegacao" aria-label="Navegação principal">
+                <a href="#perfil">Meu perfil</a>
+                <a href="#resultados">Oportunidades</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero" aria-labelledby="titulo-principal">
+            <p class="sobretitulo">Seu próximo passo profissional começa aqui</p>
+            <h1 id="titulo-principal">Encontre oportunidades que combinam com você.</h1>
+            <p>Informe suas competências e descubra como seu perfil se conecta às vagas de tecnologia disponíveis no catálogo.</p>
+        </section>
+
+        <section class="secao-formulario" id="perfil" aria-labelledby="titulo-formulario">
+            <div class="cabecalho-secao">
+                <span class="numero-secao" aria-hidden="true">01</span>
+                <div>
+                    <h2 id="titulo-formulario">Conte-nos um pouco sobre você</h2>
+                    <p>Preencha seu perfil para receber uma análise de compatibilidade.</p>
+                </div>
+            </div>
+
+            <form id="form-candidato" novalidate>
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" maxlength="80" required>
+                </div>
+
+                <div class="campo">
+                    <label for="area-interesse">Área de interesse</label>
+                    <select id="area-interesse" name="areaInteresse" required>
+                        <option value="">Selecione sua área de interesse</option>
+                        <option value="Front-end">Front-end</option>
+                        <option value="Back-end">Back-end</option>
+                        <option value="Full Stack">Full Stack</option>
+                        <option value="Qualquer área">Qualquer área de desenvolvimento</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="cidade">Cidade</label>
+                    <select id="cidade" name="cidade" required>
+                        <option value="">Carregando cidades…</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="experiencia">Tempo de experiência</label>
+                    <select id="experiencia" name="experiencia" required>
+                        <option value="">Selecione seu tempo de experiência</option>
+                        <option value="Sem experiência">Sem experiência</option>
+                        <option value="Até 6 meses">Até 6 meses</option>
+                        <option value="6 meses a 1 ano">6 meses a 1 ano</option>
+                        <option value="1 a 2 anos">1 a 2 anos</option>
+                        <option value="Mais de 2 anos">Mais de 2 anos</option>
+                    </select>
+                </div>
+
+                <fieldset id="grupo-competencias" aria-describedby="ajuda-competencias erro-competencias">
+                    <legend>Competências</legend>
+                    <p class="texto-ajuda" id="ajuda-competencias">Selecione pelo menos uma competência que você já possui.</p>
+                    <div class="opcoes-competencias">
+                        <label><input type="checkbox" name="competencias" value="APIs REST"> APIs REST</label>
+                        <label><input type="checkbox" name="competencias" value="CSS"> CSS</label>
+                        <label><input type="checkbox" name="competencias" value="DOM"> DOM</label>
+                        <label><input type="checkbox" name="competencias" value="Git"> Git</label>
+                        <label><input type="checkbox" name="competencias" value="GitHub"> GitHub</label>
+                        <label><input type="checkbox" name="competencias" value="HTML"> HTML</label>
+                        <label><input type="checkbox" name="competencias" value="Java"> Java</label>
+                        <label><input type="checkbox" name="competencias" value="JavaScript"> JavaScript</label>
+                        <label><input type="checkbox" name="competencias" value="Node.js"> Node.js</label>
+                        <label><input type="checkbox" name="competencias" value="PostgreSQL"> PostgreSQL</label>
+                        <label><input type="checkbox" name="competencias" value="React"> React</label>
+                        <label><input type="checkbox" name="competencias" value="Responsividade"> Responsividade</label>
+                    </div>
+                    <p class="mensagem-erro" id="erro-competencias" aria-live="polite"></p>
+                </fieldset>
+
+                <p class="mensagem-erro" id="erro-formulario" role="alert" hidden></p>
+                <p class="texto-ajuda" id="feedback-formulario" aria-live="polite"></p>
+
+                <button class="botao-principal" type="submit">Encontrar oportunidades</button>
+            </form>
+        </section>
+
+        <section class="area-status" id="resumo" aria-live="polite" aria-atomic="true" hidden>
+            <p id="texto-resumo"></p>
+        </section>
+
+        <section class="secao-resultados" id="resultados" aria-labelledby="titulo-resultados" hidden>
+            <div class="cabecalho-secao">
+                <span class="numero-secao" aria-hidden="true">02</span>
+                <div>
+                    <h2 id="titulo-resultados">Sua análise de oportunidades</h2>
+                    <p>Veja os pontos de conexão entre suas competências e os requisitos das vagas.</p>
+                </div>
+            </div>
+
+            <section class="bloco-melhor-vaga" id="melhor-vaga" aria-labelledby="titulo-melhor-vaga">
+                <h3 id="titulo-melhor-vaga">Melhor oportunidade para seu perfil</h3>
+                <article id="card-melhor-vaga"></article>
+            </section>
+
+            <section class="bloco-outras-vagas" id="outras-vagas" aria-labelledby="titulo-outras-vagas">
+                <h3 id="titulo-outras-vagas">Outras oportunidades</h3>
+                <p class="texto-ajuda" id="quantidade-vagas"></p>
+                <div id="lista-vagas" class="lista-vagas"></div>
+            </section>
+
+            <section class="bloco-competencias" id="competencias" aria-labelledby="titulo-competencias">
+                <h3 id="titulo-competencias">Como fortalecer seu perfil</h3>
+                <p>Estas competências aparecem com frequência entre os requisitos ainda não atendidos das oportunidades mais compatíveis.</p>
+                <ul id="lista-competencias" class="lista-competencias"></ul>
+            </section>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© 2026 CATA — Projeto educacional desenvolvido por Juliana Silva.</p>
+    </footer>
+
+    <script type="module" src="assets/scripts/main.js"></script>
+</body>
+</html>
