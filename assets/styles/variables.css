@@ -1,0 +1,34 @@
+:root {
+    --cor-primaria: #16697A;
+    --cor-primaria-escura: #10515E;
+    --cor-secundaria: #4895FB;
+    --cor-grafite: #2F3437;
+    --cor-texto-suave: #657176;
+    --cor-offwhite: #F8F8F5;
+    --cor-branca: #FFFFFF;
+    --cor-preta: #000000;
+    --cor-borda: #D9E1E2;
+    --cor-sucesso: #26734D;
+    --cor-fundo-sucesso: #EAF5EF;
+    --cor-alerta: #A64B36;
+    --cor-fundo-alerta: #FFF0EC;
+    --cor-fundo-azul: #EDF6F7;
+
+    --fonte-titulo: "Outfit", sans-serif;
+    --fonte-texto: "Inter", sans-serif;
+
+    --titulo-principal: clamp(2rem, 6vw, 3.4rem);
+    --titulo-secundario: clamp(1.35rem, 3vw, 1.8rem);
+    --texto-normal: 1rem;
+    --texto-pequeno: 0.875rem;
+
+    --borda-arredondada: 1rem;
+    --borda-pequena: 0.65rem;
+    --largura-conteudo: 72rem;
+
+    --espacamento-minimo: 0.25rem;
+    --espacamento-pequeno: 0.5rem;
+    --espacamento-medio: 1rem;
+    --espacamento-grande: 1.5rem;
+    --espacamento-extra: 3rem;
+}
