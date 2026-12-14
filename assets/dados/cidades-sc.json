@@ -1,0 +1,1182 @@
+[
+  {
+    "id": 1,
+    "nome": "Abdon Batista - SC"
+  },
+  {
+    "id": 2,
+    "nome": "Abelardo Luz - SC"
+  },
+  {
+    "id": 3,
+    "nome": "Agrolândia - SC"
+  },
+  {
+    "id": 4,
+    "nome": "Agronômica - SC"
+  },
+  {
+    "id": 5,
+    "nome": "Água Doce - SC"
+  },
+  {
+    "id": 6,
+    "nome": "Águas de Chapecó - SC"
+  },
+  {
+    "id": 7,
+    "nome": "Águas Frias - SC"
+  },
+  {
+    "id": 8,
+    "nome": "Águas Mornas - SC"
+  },
+  {
+    "id": 9,
+    "nome": "Alfredo Wagner - SC"
+  },
+  {
+    "id": 10,
+    "nome": "Alto Bela Vista - SC"
+  },
+  {
+    "id": 11,
+    "nome": "Anchieta - SC"
+  },
+  {
+    "id": 12,
+    "nome": "Angelina - SC"
+  },
+  {
+    "id": 13,
+    "nome": "Anita Garibaldi - SC"
+  },
+  {
+    "id": 14,
+    "nome": "Anitápolis - SC"
+  },
+  {
+    "id": 15,
+    "nome": "Antônio Carlos - SC"
+  },
+  {
+    "id": 16,
+    "nome": "Apiúna - SC"
+  },
+  {
+    "id": 17,
+    "nome": "Arabutã - SC"
+  },
+  {
+    "id": 18,
+    "nome": "Araquari - SC"
+  },
+  {
+    "id": 19,
+    "nome": "Araranguá - SC"
+  },
+  {
+    "id": 20,
+    "nome": "Armazém - SC"
+  },
+  {
+    "id": 21,
+    "nome": "Arroio Trinta - SC"
+  },
+  {
+    "id": 22,
+    "nome": "Arvoredo - SC"
+  },
+  {
+    "id": 23,
+    "nome": "Ascurra - SC"
+  },
+  {
+    "id": 24,
+    "nome": "Atalanta - SC"
+  },
+  {
+    "id": 25,
+    "nome": "Aurora - SC"
+  },
+  {
+    "id": 26,
+    "nome": "Balneário Arroio do Silva - SC"
+  },
+  {
+    "id": 27,
+    "nome": "Balneário Barra do Sul - SC"
+  },
+  {
+    "id": 28,
+    "nome": "Balneário Camboriú - SC"
+  },
+  {
+    "id": 29,
+    "nome": "Balneário Gaivota - SC"
+  },
+  {
+    "id": 30,
+    "nome": "Bandeirante - SC"
+  },
+  {
+    "id": 31,
+    "nome": "Barra Bonita - SC"
+  },
+  {
+    "id": 32,
+    "nome": "Barra Velha - SC"
+  },
+  {
+    "id": 33,
+    "nome": "Bela Vista do Toldo - SC"
+  },
+  {
+    "id": 34,
+    "nome": "Belmonte - SC"
+  },
+  {
+    "id": 35,
+    "nome": "Benedito Novo - SC"
+  },
+  {
+    "id": 36,
+    "nome": "Biguaçu - SC"
+  },
+  {
+    "id": 37,
+    "nome": "Blumenau - SC"
+  },
+  {
+    "id": 38,
+    "nome": "Bocaina do Sul - SC"
+  },
+  {
+    "id": 39,
+    "nome": "Bombinhas - SC"
+  },
+  {
+    "id": 40,
+    "nome": "Bom Jardim da Serra - SC"
+  },
+  {
+    "id": 41,
+    "nome": "Bom Jesus - SC"
+  },
+  {
+    "id": 42,
+    "nome": "Bom Jesus do Oeste - SC"
+  },
+  {
+    "id": 43,
+    "nome": "Bom Retiro - SC"
+  },
+  {
+    "id": 44,
+    "nome": "Botuverá - SC"
+  },
+  {
+    "id": 45,
+    "nome": "Braço do Norte - SC"
+  },
+  {
+    "id": 46,
+    "nome": "Braço do Trombudo - SC"
+  },
+  {
+    "id": 47,
+    "nome": "Brunópolis - SC"
+  },
+  {
+    "id": 48,
+    "nome": "Brusque - SC"
+  },
+  {
+    "id": 49,
+    "nome": "Caçador - SC"
+  },
+  {
+    "id": 50,
+    "nome": "Caibi - SC"
+  },
+  {
+    "id": 51,
+    "nome": "Calmon - SC"
+  },
+  {
+    "id": 52,
+    "nome": "Camboriú - SC"
+  },
+  {
+    "id": 53,
+    "nome": "Capão Alto - SC"
+  },
+  {
+    "id": 54,
+    "nome": "Campo Alegre - SC"
+  },
+  {
+    "id": 55,
+    "nome": "Campo Belo do Sul - SC"
+  },
+  {
+    "id": 56,
+    "nome": "Campo Erê - SC"
+  },
+  {
+    "id": 57,
+    "nome": "Campos Novos - SC"
+  },
+  {
+    "id": 58,
+    "nome": "Canelinha - SC"
+  },
+  {
+    "id": 59,
+    "nome": "Canoinhas - SC"
+  },
+  {
+    "id": 60,
+    "nome": "Capinzal - SC"
+  },
+  {
+    "id": 61,
+    "nome": "Capivari de Baixo - SC"
+  },
+  {
+    "id": 62,
+    "nome": "Catanduvas - SC"
+  },
+  {
+    "id": 63,
+    "nome": "Caxambu do Sul - SC"
+  },
+  {
+    "id": 64,
+    "nome": "Celso Ramos - SC"
+  },
+  {
+    "id": 65,
+    "nome": "Cerro Negro - SC"
+  },
+  {
+    "id": 66,
+    "nome": "Chapadão do Lageado - SC"
+  },
+  {
+    "id": 67,
+    "nome": "Chapecó - SC"
+  },
+  {
+    "id": 68,
+    "nome": "Cocal do Sul - SC"
+  },
+  {
+    "id": 69,
+    "nome": "Concórdia - SC"
+  },
+  {
+    "id": 70,
+    "nome": "Cordilheira Alta - SC"
+  },
+  {
+    "id": 71,
+    "nome": "Coronel Freitas - SC"
+  },
+  {
+    "id": 72,
+    "nome": "Coronel Martins - SC"
+  },
+  {
+    "id": 73,
+    "nome": "Correia Pinto - SC"
+  },
+  {
+    "id": 74,
+    "nome": "Corupá - SC"
+  },
+  {
+    "id": 75,
+    "nome": "Criciúma - SC"
+  },
+  {
+    "id": 76,
+    "nome": "Cunha Porã - SC"
+  },
+  {
+    "id": 77,
+    "nome": "Cunhataí - SC"
+  },
+  {
+    "id": 78,
+    "nome": "Curitibanos - SC"
+  },
+  {
+    "id": 79,
+    "nome": "Descanso - SC"
+  },
+  {
+    "id": 80,
+    "nome": "Dionísio Cerqueira - SC"
+  },
+  {
+    "id": 81,
+    "nome": "Dona Emma - SC"
+  },
+  {
+    "id": 82,
+    "nome": "Doutor Pedrinho - SC"
+  },
+  {
+    "id": 83,
+    "nome": "Entre Rios - SC"
+  },
+  {
+    "id": 84,
+    "nome": "Ermo - SC"
+  },
+  {
+    "id": 85,
+    "nome": "Erval Velho - SC"
+  },
+  {
+    "id": 86,
+    "nome": "Faxinal dos Guedes - SC"
+  },
+  {
+    "id": 87,
+    "nome": "Flor do Sertão - SC"
+  },
+  {
+    "id": 88,
+    "nome": "Florianópolis - SC"
+  },
+  {
+    "id": 89,
+    "nome": "Formosa do Sul - SC"
+  },
+  {
+    "id": 90,
+    "nome": "Forquilhinha - SC"
+  },
+  {
+    "id": 91,
+    "nome": "Fraiburgo - SC"
+  },
+  {
+    "id": 92,
+    "nome": "Frei Rogério - SC"
+  },
+  {
+    "id": 93,
+    "nome": "Galvão - SC"
+  },
+  {
+    "id": 94,
+    "nome": "Garopaba - SC"
+  },
+  {
+    "id": 95,
+    "nome": "Garuva - SC"
+  },
+  {
+    "id": 96,
+    "nome": "Gaspar - SC"
+  },
+  {
+    "id": 97,
+    "nome": "Governador Celso Ramos - SC"
+  },
+  {
+    "id": 98,
+    "nome": "Grão-Pará - SC"
+  },
+  {
+    "id": 99,
+    "nome": "Gravatal - SC"
+  },
+  {
+    "id": 100,
+    "nome": "Guabiruba - SC"
+  },
+  {
+    "id": 101,
+    "nome": "Guaraciaba - SC"
+  },
+  {
+    "id": 102,
+    "nome": "Guaramirim - SC"
+  },
+  {
+    "id": 103,
+    "nome": "Guarujá do Sul - SC"
+  },
+  {
+    "id": 104,
+    "nome": "Guatambú - SC"
+  },
+  {
+    "id": 105,
+    "nome": "Herval d'Oeste - SC"
+  },
+  {
+    "id": 106,
+    "nome": "Ibiam - SC"
+  },
+  {
+    "id": 107,
+    "nome": "Ibicaré - SC"
+  },
+  {
+    "id": 108,
+    "nome": "Ibirama - SC"
+  },
+  {
+    "id": 109,
+    "nome": "Içara - SC"
+  },
+  {
+    "id": 110,
+    "nome": "Ilhota - SC"
+  },
+  {
+    "id": 111,
+    "nome": "Imaruí - SC"
+  },
+  {
+    "id": 112,
+    "nome": "Imbituba - SC"
+  },
+  {
+    "id": 113,
+    "nome": "Imbuia - SC"
+  },
+  {
+    "id": 114,
+    "nome": "Indaial - SC"
+  },
+  {
+    "id": 115,
+    "nome": "Iomerê - SC"
+  },
+  {
+    "id": 116,
+    "nome": "Ipira - SC"
+  },
+  {
+    "id": 117,
+    "nome": "Iporã do Oeste - SC"
+  },
+  {
+    "id": 118,
+    "nome": "Ipuaçu - SC"
+  },
+  {
+    "id": 119,
+    "nome": "Ipumirim - SC"
+  },
+  {
+    "id": 120,
+    "nome": "Iraceminha - SC"
+  },
+  {
+    "id": 121,
+    "nome": "Irani - SC"
+  },
+  {
+    "id": 122,
+    "nome": "Irati - SC"
+  },
+  {
+    "id": 123,
+    "nome": "Irineópolis - SC"
+  },
+  {
+    "id": 124,
+    "nome": "Itá - SC"
+  },
+  {
+    "id": 125,
+    "nome": "Itaiópolis - SC"
+  },
+  {
+    "id": 126,
+    "nome": "Itajaí - SC"
+  },
+  {
+    "id": 127,
+    "nome": "Itapema - SC"
+  },
+  {
+    "id": 128,
+    "nome": "Itapiranga - SC"
+  },
+  {
+    "id": 129,
+    "nome": "Itapoá - SC"
+  },
+  {
+    "id": 130,
+    "nome": "Ituporanga - SC"
+  },
+  {
+    "id": 131,
+    "nome": "Jaborá - SC"
+  },
+  {
+    "id": 132,
+    "nome": "Jacinto Machado - SC"
+  },
+  {
+    "id": 133,
+    "nome": "Jaguaruna - SC"
+  },
+  {
+    "id": 134,
+    "nome": "Jaraguá do Sul - SC"
+  },
+  {
+    "id": 135,
+    "nome": "Jardinópolis - SC"
+  },
+  {
+    "id": 136,
+    "nome": "Joaçaba - SC"
+  },
+  {
+    "id": 137,
+    "nome": "Joinville - SC"
+  },
+  {
+    "id": 138,
+    "nome": "José Boiteux - SC"
+  },
+  {
+    "id": 139,
+    "nome": "Jupiá - SC"
+  },
+  {
+    "id": 140,
+    "nome": "Lacerdópolis - SC"
+  },
+  {
+    "id": 141,
+    "nome": "Lages - SC"
+  },
+  {
+    "id": 142,
+    "nome": "Laguna - SC"
+  },
+  {
+    "id": 143,
+    "nome": "Lajeado Grande - SC"
+  },
+  {
+    "id": 144,
+    "nome": "Laurentino - SC"
+  },
+  {
+    "id": 145,
+    "nome": "Lauro Müller - SC"
+  },
+  {
+    "id": 146,
+    "nome": "Lebon Régis - SC"
+  },
+  {
+    "id": 147,
+    "nome": "Leoberto Leal - SC"
+  },
+  {
+    "id": 148,
+    "nome": "Lindóia do Sul - SC"
+  },
+  {
+    "id": 149,
+    "nome": "Lontras - SC"
+  },
+  {
+    "id": 150,
+    "nome": "Luiz Alves - SC"
+  },
+  {
+    "id": 151,
+    "nome": "Luzerna - SC"
+  },
+  {
+    "id": 152,
+    "nome": "Macieira - SC"
+  },
+  {
+    "id": 153,
+    "nome": "Mafra - SC"
+  },
+  {
+    "id": 154,
+    "nome": "Major Gercino - SC"
+  },
+  {
+    "id": 155,
+    "nome": "Major Vieira - SC"
+  },
+  {
+    "id": 156,
+    "nome": "Maracajá - SC"
+  },
+  {
+    "id": 157,
+    "nome": "Maravilha - SC"
+  },
+  {
+    "id": 158,
+    "nome": "Marema - SC"
+  },
+  {
+    "id": 159,
+    "nome": "Massaranduba - SC"
+  },
+  {
+    "id": 160,
+    "nome": "Matos Costa - SC"
+  },
+  {
+    "id": 161,
+    "nome": "Meleiro - SC"
+  },
+  {
+    "id": 162,
+    "nome": "Mirim Doce - SC"
+  },
+  {
+    "id": 163,
+    "nome": "Modelo - SC"
+  },
+  {
+    "id": 164,
+    "nome": "Mondaí - SC"
+  },
+  {
+    "id": 165,
+    "nome": "Monte Carlo - SC"
+  },
+  {
+    "id": 166,
+    "nome": "Monte Castelo - SC"
+  },
+  {
+    "id": 167,
+    "nome": "Morro da Fumaça - SC"
+  },
+  {
+    "id": 168,
+    "nome": "Morro Grande - SC"
+  },
+  {
+    "id": 169,
+    "nome": "Navegantes - SC"
+  },
+  {
+    "id": 170,
+    "nome": "Nova Erechim - SC"
+  },
+  {
+    "id": 171,
+    "nome": "Nova Itaberaba - SC"
+  },
+  {
+    "id": 172,
+    "nome": "Nova Trento - SC"
+  },
+  {
+    "id": 173,
+    "nome": "Nova Veneza - SC"
+  },
+  {
+    "id": 174,
+    "nome": "Novo Horizonte - SC"
+  },
+  {
+    "id": 175,
+    "nome": "Orleans - SC"
+  },
+  {
+    "id": 176,
+    "nome": "Otacílio Costa - SC"
+  },
+  {
+    "id": 177,
+    "nome": "Ouro - SC"
+  },
+  {
+    "id": 178,
+    "nome": "Ouro Verde - SC"
+  },
+  {
+    "id": 179,
+    "nome": "Paial - SC"
+  },
+  {
+    "id": 180,
+    "nome": "Painel - SC"
+  },
+  {
+    "id": 181,
+    "nome": "Palhoça - SC"
+  },
+  {
+    "id": 182,
+    "nome": "Palma Sola - SC"
+  },
+  {
+    "id": 183,
+    "nome": "Palmeira - SC"
+  },
+  {
+    "id": 184,
+    "nome": "Palmitos - SC"
+  },
+  {
+    "id": 185,
+    "nome": "Papanduva - SC"
+  },
+  {
+    "id": 186,
+    "nome": "Paraíso - SC"
+  },
+  {
+    "id": 187,
+    "nome": "Passo de Torres - SC"
+  },
+  {
+    "id": 188,
+    "nome": "Passos Maia - SC"
+  },
+  {
+    "id": 189,
+    "nome": "Paulo Lopes - SC"
+  },
+  {
+    "id": 190,
+    "nome": "Pedras Grandes - SC"
+  },
+  {
+    "id": 191,
+    "nome": "Penha - SC"
+  },
+  {
+    "id": 192,
+    "nome": "Peritiba - SC"
+  },
+  {
+    "id": 193,
+    "nome": "Pescaria Brava - SC"
+  },
+  {
+    "id": 194,
+    "nome": "Petrolândia - SC"
+  },
+  {
+    "id": 195,
+    "nome": "Balneário Piçarras - SC"
+  },
+  {
+    "id": 196,
+    "nome": "Balneário Rincão - SC"
+  },
+  {
+    "id": 197,
+    "nome": "Pinhalzinho - SC"
+  },
+  {
+    "id": 198,
+    "nome": "Pinheiro Preto - SC"
+  },
+  {
+    "id": 199,
+    "nome": "Piratuba - SC"
+  },
+  {
+    "id": 200,
+    "nome": "Planalto Alegre - SC"
+  },
+  {
+    "id": 201,
+    "nome": "Pomerode - SC"
+  },
+  {
+    "id": 202,
+    "nome": "Ponte Alta - SC"
+  },
+  {
+    "id": 203,
+    "nome": "Ponte Alta do Norte - SC"
+  },
+  {
+    "id": 204,
+    "nome": "Ponte Serrada - SC"
+  },
+  {
+    "id": 205,
+    "nome": "Porto Belo - SC"
+  },
+  {
+    "id": 206,
+    "nome": "Porto União - SC"
+  },
+  {
+    "id": 207,
+    "nome": "Pouso Redondo - SC"
+  },
+  {
+    "id": 208,
+    "nome": "Praia Grande - SC"
+  },
+  {
+    "id": 209,
+    "nome": "Presidente Castello Branco - SC"
+  },
+  {
+    "id": 210,
+    "nome": "Presidente Getúlio - SC"
+  },
+  {
+    "id": 211,
+    "nome": "Presidente Nereu - SC"
+  },
+  {
+    "id": 212,
+    "nome": "Princesa - SC"
+  },
+  {
+    "id": 213,
+    "nome": "Quilombo - SC"
+  },
+  {
+    "id": 214,
+    "nome": "Rancho Queimado - SC"
+  },
+  {
+    "id": 215,
+    "nome": "Rio das Antas - SC"
+  },
+  {
+    "id": 216,
+    "nome": "Rio do Campo - SC"
+  },
+  {
+    "id": 217,
+    "nome": "Rio do Oeste - SC"
+  },
+  {
+    "id": 218,
+    "nome": "Rio dos Cedros - SC"
+  },
+  {
+    "id": 219,
+    "nome": "Rio do Sul - SC"
+  },
+  {
+    "id": 220,
+    "nome": "Rio Fortuna - SC"
+  },
+  {
+    "id": 221,
+    "nome": "Rio Negrinho - SC"
+  },
+  {
+    "id": 222,
+    "nome": "Rio Rufino - SC"
+  },
+  {
+    "id": 223,
+    "nome": "Riqueza - SC"
+  },
+  {
+    "id": 224,
+    "nome": "Rodeio - SC"
+  },
+  {
+    "id": 225,
+    "nome": "Romelândia - SC"
+  },
+  {
+    "id": 226,
+    "nome": "Salete - SC"
+  },
+  {
+    "id": 227,
+    "nome": "Saltinho - SC"
+  },
+  {
+    "id": 228,
+    "nome": "Salto Veloso - SC"
+  },
+  {
+    "id": 229,
+    "nome": "Sangão - SC"
+  },
+  {
+    "id": 230,
+    "nome": "Santa Cecília - SC"
+  },
+  {
+    "id": 231,
+    "nome": "Santa Helena - SC"
+  },
+  {
+    "id": 232,
+    "nome": "Santa Rosa de Lima - SC"
+  },
+  {
+    "id": 233,
+    "nome": "Santa Rosa do Sul - SC"
+  },
+  {
+    "id": 234,
+    "nome": "Santa Terezinha - SC"
+  },
+  {
+    "id": 235,
+    "nome": "Santa Terezinha do Progresso - SC"
+  },
+  {
+    "id": 236,
+    "nome": "Santiago do Sul - SC"
+  },
+  {
+    "id": 237,
+    "nome": "Santo Amaro da Imperatriz - SC"
+  },
+  {
+    "id": 238,
+    "nome": "São Bento do Sul - SC"
+  },
+  {
+    "id": 239,
+    "nome": "São Bernardino - SC"
+  },
+  {
+    "id": 240,
+    "nome": "São Bonifácio - SC"
+  },
+  {
+    "id": 241,
+    "nome": "São Carlos - SC"
+  },
+  {
+    "id": 242,
+    "nome": "São Cristóvão do Sul - SC"
+  },
+  {
+    "id": 243,
+    "nome": "São Domingos - SC"
+  },
+  {
+    "id": 244,
+    "nome": "São Francisco do Sul - SC"
+  },
+  {
+    "id": 245,
+    "nome": "São João Batista - SC"
+  },
+  {
+    "id": 246,
+    "nome": "São João do Itaperiú - SC"
+  },
+  {
+    "id": 247,
+    "nome": "São João do Oeste - SC"
+  },
+  {
+    "id": 248,
+    "nome": "São João do Sul - SC"
+  },
+  {
+    "id": 249,
+    "nome": "São Joaquim - SC"
+  },
+  {
+    "id": 250,
+    "nome": "São José - SC"
+  },
+  {
+    "id": 251,
+    "nome": "São José do Cedro - SC"
+  },
+  {
+    "id": 252,
+    "nome": "São José do Cerrito - SC"
+  },
+  {
+    "id": 253,
+    "nome": "São Lourenço do Oeste - SC"
+  },
+  {
+    "id": 254,
+    "nome": "São Ludgero - SC"
+  },
+  {
+    "id": 255,
+    "nome": "São Martinho - SC"
+  },
+  {
+    "id": 256,
+    "nome": "São Miguel da Boa Vista - SC"
+  },
+  {
+    "id": 257,
+    "nome": "São Miguel do Oeste - SC"
+  },
+  {
+    "id": 258,
+    "nome": "São Pedro de Alcântara - SC"
+  },
+  {
+    "id": 259,
+    "nome": "Saudades - SC"
+  },
+  {
+    "id": 260,
+    "nome": "Schroeder - SC"
+  },
+  {
+    "id": 261,
+    "nome": "Seara - SC"
+  },
+  {
+    "id": 262,
+    "nome": "Serra Alta - SC"
+  },
+  {
+    "id": 263,
+    "nome": "Siderópolis - SC"
+  },
+  {
+    "id": 264,
+    "nome": "Sombrio - SC"
+  },
+  {
+    "id": 265,
+    "nome": "Sul Brasil - SC"
+  },
+  {
+    "id": 266,
+    "nome": "Taió - SC"
+  },
+  {
+    "id": 267,
+    "nome": "Tangará - SC"
+  },
+  {
+    "id": 268,
+    "nome": "Tigrinhos - SC"
+  },
+  {
+    "id": 269,
+    "nome": "Tijucas - SC"
+  },
+  {
+    "id": 270,
+    "nome": "Timbé do Sul - SC"
+  },
+  {
+    "id": 271,
+    "nome": "Timbó - SC"
+  },
+  {
+    "id": 272,
+    "nome": "Timbó Grande - SC"
+  },
+  {
+    "id": 273,
+    "nome": "Três Barras - SC"
+  },
+  {
+    "id": 274,
+    "nome": "Treviso - SC"
+  },
+  {
+    "id": 275,
+    "nome": "Treze de Maio - SC"
+  },
+  {
+    "id": 276,
+    "nome": "Treze Tílias - SC"
+  },
+  {
+    "id": 277,
+    "nome": "Trombudo Central - SC"
+  },
+  {
+    "id": 278,
+    "nome": "Tubarão - SC"
+  },
+  {
+    "id": 279,
+    "nome": "Tunápolis - SC"
+  },
+  {
+    "id": 280,
+    "nome": "Turvo - SC"
+  },
+  {
+    "id": 281,
+    "nome": "União do Oeste - SC"
+  },
+  {
+    "id": 282,
+    "nome": "Urubici - SC"
+  },
+  {
+    "id": 283,
+    "nome": "Urupema - SC"
+  },
+  {
+    "id": 284,
+    "nome": "Urussanga - SC"
+  },
+  {
+    "id": 285,
+    "nome": "Vargeão - SC"
+  },
+  {
+    "id": 286,
+    "nome": "Vargem - SC"
+  },
+  {
+    "id": 287,
+    "nome": "Vargem Bonita - SC"
+  },
+  {
+    "id": 288,
+    "nome": "Vidal Ramos - SC"
+  },
+  {
+    "id": 289,
+    "nome": "Videira - SC"
+  },
+  {
+    "id": 290,
+    "nome": "Vitor Meireles - SC"
+  },
+  {
+    "id": 291,
+    "nome": "Witmarsum - SC"
+  },
+  {
+    "id": 292,
+    "nome": "Xanxerê - SC"
+  },
+  {
+    "id": 293,
+    "nome": "Xavantina - SC"
+  },
+  {
+    "id": 294,
+    "nome": "Xaxim - SC"
+  },
+  {
+    "id": 295,
+    "nome": "Zortéa - SC"
+  }
+]
