@@ -548,6 +548,7 @@ fieldset[aria-invalid="true"] {
 
 .card-vaga .indicador-compatibilidade {
     max-width: 18rem;
+    flex-wrap: wrap;
 }
 
 .detalhes-vaga {
