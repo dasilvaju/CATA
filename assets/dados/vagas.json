@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "empresa": "Lumina Tech",
+    "cargo": "Desenvolvedor Front-end Júnior",
+    "local": "Florianópolis - SC",
+    "descricao": "Atuação no desenvolvimento de interfaces modernas para aplicações web.",
+    "requisitos": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Git",
+      "GitHub",
+      "Responsividade"
+    ],
+    "salario": "R$ 3.800",
+    "modalidade": "Remoto",
+    "nivel": "Júnior",
+    "area": "Front-end",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Git",
+      "Responsividade"
+    ]
+  },
+  {
+    "id": 2,
+    "empresa": "Pixel Software",
+    "cargo": "Desenvolvedor React Pleno",
+    "descricao": "Desenvolvimento e manutenção de aplicações utilizando React.",
+    "requisitos": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Git",
+      "GitHub",
+      "APIs REST"
+    ],
+    "salario": "R$ 6.500",
+    "modalidade": "Híbrido",
+    "local": "Joinville - SC",
+    "nivel": "Pleno",
+    "area": "Front-end",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "APIs REST"
+    ]
+  },
+  {
+    "id": 3,
+    "empresa": "CodeBridge Solutions",
+    "cargo": "Desenvolvedor Full Stack Pleno",
+    "descricao": "Desenvolvimento de aplicações web completas, atuando no front-end e back-end.",
+    "requisitos": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "PostgreSQL",
+      "Git",
+      "GitHub",
+      "APIs REST"
+    ],
+    "salario": "R$ 8.000",
+    "modalidade": "Remoto",
+    "local": "Criciúma - SC",
+    "nivel": "Pleno",
+    "area": "Full Stack",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "React",
+      "PostgreSQL",
+      "APIs REST"
+    ]
+  },
+  {
+    "id": 4,
+    "empresa": "AgroSys Labs",
+    "cargo": "Desenvolvedor Full Stack",
+    "descricao": "Atuação na evolução de um sistema ERP voltado ao agronegócio, desenvolvendo novas funcionalidades e melhorias.",
+    "requisitos": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node.js",
+      "PostgreSQL",
+      "Git",
+      "GitHub",
+      "APIs REST"
+    ],
+    "salario": "R$ 6.800",
+    "modalidade": "Presencial",
+    "local": "Florianópolis - SC",
+    "nivel": "Pleno",
+    "area": "Full Stack",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "PostgreSQL",
+      "APIs REST"
+    ]
+  },
+  {
+    "id": 5,
+    "empresa": "Motion Software",
+    "cargo": "Desenvolvedor Node + React",
+    "descricao": "Desenvolvimento de aplicações web modernas utilizando React, Node.js e APIs REST.",
+    "requisitos": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Git",
+      "GitHub",
+      "APIs REST",
+      "Responsividade"
+    ],
+    "salario": "R$ 7.200",
+    "modalidade": "Remoto",
+    "local": "Chapecó - SC",
+    "nivel": "Pleno",
+    "area": "Full Stack",
+    "stack": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "APIs REST"
+    ]
+  },
+  {
+    "id": 6,
+    "empresa": "CloudFit Systems",
+    "cargo": "Desenvolvedor Back-end",
+    "descricao": "Participação na evolução de serviços e APIs para uma plataforma de alta disponibilidade.",
+    "requisitos": [
+      "JavaScript",
+      "Node.js",
+      "PostgreSQL",
+      "Git",
+      "GitHub",
+      "APIs REST"
+    ],
+    "salario": "R$ 8.500",
+    "modalidade": "Híbrido",
+    "local": "Florianópolis - SC",
+    "nivel": "Sênior",
+    "area": "Back-end",
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "PostgreSQL",
+      "APIs REST"
+    ]
+  }
+]
